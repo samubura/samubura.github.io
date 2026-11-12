@@ -14,6 +14,20 @@
     "inPress": false
   },
   {
+    "title": "JaKtA: Closing the Tooling Gap for Mainstream BDI",
+    "year": "2026",
+    "venue": "Agents and Multi-Agent Systems Development",
+    "doi": "10.1007/978-3-032-01082-7_6",
+    "authors": [
+      "Martina Baiardi",
+      "Samuele Burattini",
+      "Giovanni Ciatto",
+      "Danilo Pianini"
+    ],
+    "type": "chapter",
+    "inPress": false
+  },
+  {
     "title": "Hypermedia-based digital twin ecosystems: A proposal for digital twin interoperability",
     "year": "2026",
     "venue": "Future Gener. Comput. Syst.",

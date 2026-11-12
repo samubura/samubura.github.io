@@ -70,7 +70,7 @@ def parse(text):
             "venue": detex(field(chunk, "journal", "booktitle", "series")),
             "doi": detex(field(chunk, "doi")).replace("\\", ""),
             "authors": author_list(field(chunk, "author")),
-            "type": "journal" if kind == "article" else "conference",
+            "type": {"article": "journal", "incollection": "chapter"}.get(kind, "conference"),
             "inPress": kind == "unpublished" or "submitted" in year.lower(),
         })
     pubs.sort(key=lambda p: (p["year"] or "0000", p["title"]), reverse=True)
