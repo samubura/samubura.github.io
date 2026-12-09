@@ -23,9 +23,14 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: cv
+          root_file: cv-llt.tex
+      - run: cp cv/cv-llt.pdf static/Samuele_Burattini_CV.pdf
       - run: npm ci
       # `prebuild` runs gen_pubs.py, so the publication list is always regenerated
-      # from cv/own-bib.bib. The CV PDF is built locally by ./update.sh (no TeX Live here).
+      # from cv/own-bib.bib.
       - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

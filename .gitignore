@@ -21,3 +21,7 @@ cv/*.out
 cv/*.run.xml
 cv/*.synctex.gz
 cv/comment.cut
+cv/cv-llt.pdf
+
+# Built by CI from cv/
+static/Samuele_Burattini_CV.pdf

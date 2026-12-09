@@ -18,11 +18,11 @@ which the pages import — so the website and the CV can't disagree.
 and in CI, so you never have to remember it.
 
 ```sh
-./update.sh        # rebuild the CV PDF from LaTeX + regenerate publications
+./update.sh        # local preview: rebuild the CV PDF from LaTeX + regenerate publications
 ```
 
-The PDF served at `/Samuele_Burattini_CV.pdf` is built locally by `update.sh` and committed,
-since CI has no TeX Live.
+CI builds the PDF served at `/Samuele_Burattini_CV.pdf` from `cv/` on every push, so you
+only need to push your `.tex`/`.bib` edits.
 
 ## Where things live
 
